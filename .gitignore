@@ -1,0 +1,14 @@
+# build output
+build/
+
+# program outputs
+answer.json
+scene.ply
+
+# python viewer environment
+viewer/.venv/
+**/__pycache__/
+
+# misc
+*.o
+.DS_Store

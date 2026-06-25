@@ -1,0 +1,9 @@
+# Keep the build context small and the image clean: none of these are needed to
+# build inside the container.
+build/
+.git/
+viewer/.venv/
+**/__pycache__/
+answer.json
+*.ply
+data/
